@@ -1,0 +1,28 @@
+{
+  "base_url": "https://helpdesk.example.com/api",
+  "tickets_dir": "C:/Users/<you>/Documents/tickets",
+  "context_dir": "",
+  "token": "",
+  "headers": {},
+  "ticket_pattern": "^[A-Za-z0-9][A-Za-z0-9-]{3,40}$",
+  "email_body_suffix": ".email.html",
+  "endpoints": {
+    "detail": "/tickets/{ticket}",
+    "file": "/tickets/{ticket}/files/{file}",
+    "attachment_list": "/tickets/{ticket}/emails/{stem}/attachments",
+    "attachment": "/tickets/{ticket}/emails/{stem}/attachments/{file}"
+  },
+  "fields": {
+    "status_key": "status",
+    "status_ok": "ok",
+    "data_key": "threads",
+    "thread_id": "id",
+    "action": "type",
+    "author": "author",
+    "created": "created_at",
+    "note": "body",
+    "files": "files",
+    "file_url": "url",
+    "file_name": "name"
+  }
+}
